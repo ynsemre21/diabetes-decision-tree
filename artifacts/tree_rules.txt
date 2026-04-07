@@ -1,0 +1,31 @@
+|--- Glucose <= 1.10
+|   |--- BMI <= -0.75
+|   |   |--- Glucose <= 0.99
+|   |   |   |--- Glucose <= 0.39
+|   |   |   |   |--- class: 0
+|   |   |   |--- Glucose >  0.39
+|   |   |   |   |--- class: 0
+|   |   |--- Glucose >  0.99
+|   |   |   |--- class: 1
+|   |--- BMI >  -0.75
+|   |   |--- Age <= -0.41
+|   |   |   |--- Glucose <= 0.19
+|   |   |   |   |--- class: 0
+|   |   |   |--- Glucose >  0.19
+|   |   |   |   |--- class: 0
+|   |   |--- Age >  -0.41
+|   |   |   |--- Glucose <= -0.47
+|   |   |   |   |--- class: 0
+|   |   |   |--- Glucose >  -0.47
+|   |   |   |   |--- class: 1
+|--- Glucose >  1.10
+|   |--- BMI <= -1.37
+|   |   |--- class: 0
+|   |--- BMI >  -1.37
+|   |   |--- Insulin <= -0.73
+|   |   |   |--- class: 0
+|   |   |--- Insulin >  -0.73
+|   |   |   |--- Insulin <= 5.16
+|   |   |   |   |--- class: 1
+|   |   |   |--- Insulin >  5.16
+|   |   |   |   |--- class: 0
